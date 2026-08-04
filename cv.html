@@ -1,0 +1,115 @@
+---
+layout: default
+slug: cv
+permalink: /cv/
+title: CV — James Verster
+description: Full CV for James Verster — aspiring engineer, Crewe, Cheshire. Seeking a Level 2/3 engineering apprenticeship from September 2026.
+---
+{%- assign d = site.data.content -%}
+{%- assign p = d.profile -%}
+
+<section class="section section--cv">
+  <div class="wrap wrap--narrow">
+
+    <header class="cv__head" data-reveal>
+      <p class="eyebrow"><i>CV</i> Curriculum vitae</p>
+      <h1 class="cv__name">{{ p.name }}</h1>
+      <p class="cv__meta mono">
+        {{ p.location }} <span class="dot">·</span>
+        <a href="{{ p.github }}" target="_blank" rel="noopener">github.com/{{ site.github_username }}</a>
+        <span class="dot">·</span> jamesverster.com
+      </p>
+      <p class="cv__status"><span class="chip"><span class="chip__dot"></span>{{ p.status }}</span></p>
+      <div class="btn-row no-print">
+        <button class="btn btn--primary" data-print>
+          Print / save as PDF
+        </button>
+        <a class="btn" href="{{ '/' | relative_url }}">Back to site</a>
+      </div>
+    </header>
+
+    <div class="cv">
+
+      <section class="cv__block" data-reveal>
+        <h2 class="cv__h">Profile</h2>
+        {%- for para in d.about.body %}
+        <p>{{ para }}</p>
+        {%- endfor %}
+      </section>
+
+      <section class="cv__block" data-reveal>
+        <h2 class="cv__h">Personal engineering portfolio</h2>
+        {%- for item in d.portfolio.items %}
+        <div class="cv__entry">
+          <div class="cv__entry-head">
+            <h3>{{ item.title }} <span class="cv__sub">— {{ item.subtitle }}</span></h3>
+            <span class="cv__when mono">{{ item.period }}</span>
+          </div>
+          <p>{{ item.body }}</p>
+          <ul>
+            {%- for pt in item.points %}
+            <li>{{ pt }}</li>
+            {%- endfor %}
+          </ul>
+          {%- if item.link %}
+          <p class="cv__link"><a href="{{ item.link.url }}" target="_blank" rel="noopener">{{ item.link.url | remove: 'https://' }}</a></p>
+          {%- endif %}
+        </div>
+        {%- endfor %}
+      </section>
+
+      <section class="cv__block" data-reveal>
+        <h2 class="cv__h">Work experience</h2>
+        {%- for job in d.experience.items %}
+        <div class="cv__entry">
+          <div class="cv__entry-head">
+            <h3>{{ job.role }} <span class="cv__sub">— {{ job.org }}, {{ job.place }}</span></h3>
+            <span class="cv__when mono">{{ job.period }}</span>
+          </div>
+          <ul>
+            {%- for pt in job.points %}
+            <li>{{ pt }}</li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endfor %}
+      </section>
+
+      <section class="cv__block" data-reveal>
+        <h2 class="cv__h">Qualifications &amp; training</h2>
+        {%- for q in d.qualifications.items %}
+        <div class="cv__entry">
+          <div class="cv__entry-head">
+            <h3>{{ q.title }}</h3>
+            <span class="cv__when mono">{{ q.meta }}</span>
+          </div>
+          <p>{{ q.body }}</p>
+        </div>
+        {%- endfor %}
+      </section>
+
+      <section class="cv__block" data-reveal>
+        <h2 class="cv__h">Skills</h2>
+        <dl class="cv__skills">
+          {%- for g in d.skills.groups %}
+          <div>
+            <dt>{{ g.label }}</dt>
+            <dd>{{ g.items | join: ' · ' }}</dd>
+          </div>
+          {%- endfor %}
+        </dl>
+      </section>
+
+      <section class="cv__block" data-reveal>
+        <h2 class="cv__h">Interests</h2>
+        <p>{{ d.interests.items | join: ' · ' }}</p>
+      </section>
+
+      <section class="cv__block" data-reveal>
+        <h2 class="cv__h">References</h2>
+        <p>{{ d.contact.references }}</p>
+      </section>
+
+    </div>
+  </div>
+</section>

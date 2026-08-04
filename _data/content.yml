@@ -1,0 +1,187 @@
+# ---------------------------------------------------------------------------
+# All site copy lives here. Edit this file to update the website — no HTML
+# knowledge needed. Anything left blank is simply not rendered.
+# ---------------------------------------------------------------------------
+
+profile:
+  name: James Verster
+  role: Aspiring engineer
+  location: Crewe, Cheshire
+  status: Seeking a Level 2/3 engineering apprenticeship — September 2026
+  github: https://github.com/thejamesverster
+  linkedin: ""   # add a LinkedIn URL here and the button appears automatically
+
+hero:
+  lines:
+    - Machining
+    - Drawing
+    - Building
+  lead: >-
+    Sixteen, relocating from Northern Ireland to Crewe, and starting an
+    engineering career the practical way — through the apprenticeship route.
+
+about:
+  heading: Profile
+  body:
+    - >-
+      I am a sixteen-year-old aspiring engineer, relocating from Northern
+      Ireland to Crewe to start my career through the apprenticeship route.
+      I learn by building: I am currently running my own benchtop CNC machining
+      project, documented end-to-end, and working in a bike workshop while
+      completing the Cytech Technical One qualification.
+    - >-
+      I am comfortable reading and producing technical drawings, and I am now
+      transferring that skill to CAD. I am looking for a Level 2/3 engineering
+      apprenticeship starting September 2026.
+  facts:
+    - label: Based
+      value: Crewe, Cheshire
+    - label: Available
+      value: September 2026
+    - label: Seeking
+      value: Level 2/3 apprenticeship
+    - label: Focus
+      value: Machining · CAD/CAM
+
+portfolio:
+  heading: Personal engineering portfolio
+  note: >-
+    Practical work done on my own time, on my own machine — the evidence behind
+    the CV.
+  items:
+    - index: "01"
+      title: CNC machining project
+      subtitle: Own machine, own workshop
+      period: 2026 — present
+      status: In progress
+      body: >-
+        Learning to set up, program and operate my own benchtop CNC machine:
+        workholding, tooling, feeds and speeds, and G-code. I am designing and
+        machining my own parts, and documenting the whole build publicly — CAD
+        files, G-code, photographs, the build log, and the mistakes fixed along
+        the way.
+      points:
+        - Machine setup, workholding and tool selection
+        - Feeds, speeds and finishing passes
+        - CAM workflow through to verified G-code
+        - Public build log — including what went wrong
+      link:
+        label: Build log on GitHub
+        url: https://github.com/thejamesverster
+        note: Repository publishing soon
+
+    - index: "02"
+      title: Technical drawing
+      subtitle: Freehand to CAD
+      period: Ongoing
+      status: Self-taught
+      body: >-
+        Detailed freehand technical and anatomical studies with labelled
+        structure — drawing what is underneath the surface, not just the
+        outline. It is the same instinct an engineering drawing needs: know
+        what the part is doing before you dimension it.
+      points:
+        - Freehand technical and anatomical study
+        - Labelled structure and section thinking
+        - Reading and producing technical drawings
+        - Now transferring the same approach to CAD
+
+    - index: "03"
+      title: AI as an engineering assistant
+      subtitle: Used critically, documented openly
+      period: 2026 — present
+      status: In progress
+      body: >-
+        I use AI tools as a working assistant rather than an answer machine:
+        researching design decisions, generating and debugging G-code,
+        checking tolerances and material choices, and writing up the build log.
+        The repository shows the prompts and the process, not only the results.
+      points:
+        - Research and design-decision checks
+        - G-code generation and debugging
+        - Tolerance and materials sanity checks
+        - Documentation and build-log write-up
+
+experience:
+  heading: Work experience
+  items:
+    - role: Workshop Assistant
+      org: Independent bike workshop
+      place: Crewe, Cheshire
+      period: August 2026 — present
+      points:
+        - Assisting qualified mechanics with servicing and repair — brakes, gears, drivetrain, wheels and safety checks.
+        - Working to workshop health & safety practice; using hand tools and workshop equipment daily.
+        - Handling customer bikes with care and to deadline.
+
+qualifications:
+  heading: Qualifications & training
+  items:
+    - title: Cytech Technical One (Theory)
+      meta: In progress — August 2026
+      body: >-
+        Industry-recognised cycle-technician certification (Cytech /
+        Association of Cycle Traders): workshop health & safety and legal
+        requirements, torque settings, lubricants, pre-delivery inspection to
+        British Standards, and consumer law — completed alongside paid workshop
+        experience.
+    - title: GCSEs — CCEA (Northern Ireland)
+      meta: Results 20 August 2026
+      body: >-
+        Full GCSE results are published on 20 August 2026. Subject grades will
+        be listed here on results day, with England grade equivalents alongside
+        the CCEA letters.
+    - title: Engineering study
+      meta: From September 2026
+      body: >-
+        Confirmed after results day and enrolment. The target is a Level 2/3
+        engineering apprenticeship — machining, fabrication or maintenance.
+
+skills:
+  heading: Skills
+  groups:
+    - label: Workshop
+      items:
+        - Hand tools
+        - Measurement & marking out
+        - Assembly
+        - Safe working practice
+    - label: CNC
+      items:
+        - Machine setup
+        - Workholding
+        - G-code
+        - CAM workflow
+        - Feeds & speeds
+    - label: Drawing & CAD
+      items:
+        - Freehand technical drawing
+        - Reading engineering drawings
+        - Learning CAD
+    - label: AI-assisted working
+      items:
+        - Research
+        - Code & G-code debugging
+        - Calculation checks
+        - Documentation
+    - label: General
+      items:
+        - Punctual
+        - Practical
+        - Keen to learn from time-served engineers
+
+interests:
+  heading: Interests
+  items:
+    - Cycling and bike mechanics
+    - Drawing
+    - Making and fixing things
+
+contact:
+  heading: Get in touch
+  body: >-
+    I am looking for a Level 2/3 engineering apprenticeship in and around
+    Crewe, starting September 2026. The quickest way to see how I work is the
+    build log — the whole project is public, mistakes included. Employers and
+    training providers are welcome to get in touch through GitHub.
+  references: References available on request.

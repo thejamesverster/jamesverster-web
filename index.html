@@ -1,0 +1,272 @@
+---
+layout: default
+slug: home
+title: James Verster — Aspiring Engineer, Crewe
+---
+{%- assign d = site.data.content -%}
+{%- assign p = d.profile -%}
+
+<!-- ═══ HERO ═══════════════════════════════════════════════════════════ -->
+<section class="hero" id="top">
+  <div class="wrap hero__inner">
+
+    <div class="hero__text">
+      <p class="hero__eyebrow mono">
+        <span class="tick"></span>{{ p.location }} &nbsp;·&nbsp; EST. 2009
+      </p>
+
+      <h1 class="hero__title">
+        <span class="hero__name" data-letters>{{ p.name }}</span>
+      </h1>
+
+      <p class="hero__roles" aria-label="{{ d.hero.lines | join: ', ' }}">
+        {%- for line in d.hero.lines -%}
+        <span class="hero__role" style="--i:{{ forloop.index0 }}">{{ line }}</span>{% unless forloop.last %}<span class="hero__sep" aria-hidden="true">/</span>{% endunless %}
+        {%- endfor -%}
+      </p>
+
+      <p class="hero__lead">{{ d.hero.lead }}</p>
+
+      <p class="hero__status">
+        <span class="chip"><span class="chip__dot"></span>{{ p.status }}</span>
+      </p>
+
+      <div class="btn-row">
+        <a class="btn btn--primary" href="#portfolio">
+          View portfolio
+          <svg class="btn__arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn" href="{{ '/cv/' | relative_url }}">Read the CV</a>
+      </div>
+    </div>
+
+    <!-- Blueprint part drawing + animated toolpath -->
+    <div class="hero__draw" aria-hidden="true">
+      <div class="draw__frame">
+        <span class="draw__corner draw__corner--tl"></span>
+        <span class="draw__corner draw__corner--tr"></span>
+        <span class="draw__corner draw__corner--bl"></span>
+        <span class="draw__corner draw__corner--br"></span>
+
+        <svg class="draw__svg" viewBox="0 0 340 260" role="img">
+          <defs>
+            <path id="jv-toolpath"
+                  d="M40 34 L246 34 L296 84 L296 214 L40 214 Z" />
+            <marker id="jv-arrow" viewBox="0 0 8 8" refX="4" refY="4"
+                    markerWidth="5" markerHeight="5" orient="auto">
+              <path d="M0 1 L6 4 L0 7 z" fill="var(--line-strong)"/>
+            </marker>
+          </defs>
+
+          <!-- construction / centre lines -->
+          <g class="draw__construction">
+            <line x1="168" y1="10" x2="168" y2="240"/>
+            <line x1="16" y1="124" x2="320" y2="124"/>
+          </g>
+
+          <!-- dimensions -->
+          <g class="draw__dims">
+            <line x1="40" y1="238" x2="296" y2="238" marker-start="url(#jv-arrow)" marker-end="url(#jv-arrow)"/>
+            <text x="168" y="252" text-anchor="middle">256.00</text>
+            <line x1="316" y1="34" x2="316" y2="214" marker-start="url(#jv-arrow)" marker-end="url(#jv-arrow)"/>
+            <text x="328" y="128" text-anchor="middle" transform="rotate(90 328 128)">180.00</text>
+          </g>
+
+          <!-- the part outline, drawn on load -->
+          <use href="#jv-toolpath" class="draw__outline"/>
+
+          <!-- features -->
+          <g class="draw__features">
+            <circle cx="72" cy="66" r="10"/>
+            <circle cx="72" cy="182" r="10"/>
+            <circle cx="264" cy="182" r="10"/>
+            <path d="M136 106 h68 a16 16 0 0 1 0 32 h-68 a16 16 0 0 1 0-32 z"/>
+          </g>
+          <g class="draw__crosses">
+            <path d="M72 60v12M66 66h12M72 176v12M66 182h12M264 176v12M258 182h12"/>
+          </g>
+
+          <!-- cutter travelling the toolpath -->
+          <g class="draw__cutter">
+            <circle r="7" class="draw__cutter-ring"/>
+            <circle r="2.4" class="draw__cutter-dot"/>
+            <animateMotion dur="9s" repeatCount="indefinite" rotate="auto"
+                           keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+              <mpath href="#jv-toolpath"/>
+            </animateMotion>
+          </g>
+        </svg>
+
+        <div class="draw__label mono">
+          <span>PART-001</span><span>REV A</span><span>MATL: 6082-T6</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="hero__scroll mono" href="#profile">
+    <span>SCROLL</span>
+    <span class="hero__scroll-line"></span>
+  </a>
+</section>
+
+<!-- ═══ TICKER ═════════════════════════════════════════════════════════ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    {%- for n in (1..2) -%}
+    <span>CNC MACHINING</span><span class="ticker__dot"></span>
+    <span>G-CODE</span><span class="ticker__dot"></span>
+    <span>TECHNICAL DRAWING</span><span class="ticker__dot"></span>
+    <span>CAD / CAM</span><span class="ticker__dot"></span>
+    <span>BIKE WORKSHOP</span><span class="ticker__dot"></span>
+    <span>CYTECH TECHNICAL ONE</span><span class="ticker__dot"></span>
+    <span>APPRENTICESHIP 2026</span><span class="ticker__dot"></span>
+    {%- endfor -%}
+  </div>
+</div>
+
+<!-- ═══ 01 PROFILE ═════════════════════════════════════════════════════ -->
+<section class="section" id="profile">
+  <div class="wrap">
+    <header class="section__head" data-reveal>
+      <p class="eyebrow"><i>01</i> {{ d.about.heading }}</p>
+      <span class="section__rule"></span>
+    </header>
+
+    <div class="profile__grid">
+      <div class="profile__body" data-reveal>
+        {%- for para in d.about.body %}
+        <p class="lede">{{ para }}</p>
+        {%- endfor %}
+      </div>
+
+      <ul class="factlist" data-reveal data-reveal-stagger>
+        {%- for f in d.about.facts %}
+        <li class="fact">
+          <span class="fact__label mono">{{ f.label }}</span>
+          <span class="fact__value">{{ f.value }}</span>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 02 PORTFOLIO ═══════════════════════════════════════════════════ -->
+<section class="section section--alt" id="portfolio">
+  <div class="wrap">
+    <header class="section__head" data-reveal>
+      <p class="eyebrow"><i>02</i> {{ d.portfolio.heading }}</p>
+      <span class="section__rule"></span>
+    </header>
+    <p class="section__note" data-reveal>{{ d.portfolio.note }}</p>
+
+    <div class="cards">
+      {%- for item in d.portfolio.items %}
+      <article class="card" data-reveal data-tilt>
+        <span class="card__glow" aria-hidden="true"></span>
+        <div class="card__head">
+          <span class="card__index mono">{{ item.index }}</span>
+          <span class="card__status mono">{{ item.status }}</span>
+        </div>
+
+        <h3 class="card__title">{{ item.title }}</h3>
+        <p class="card__subtitle mono">{{ item.subtitle }} · {{ item.period }}</p>
+        <p class="card__body">{{ item.body }}</p>
+
+        <ul class="card__points">
+          {%- for pt in item.points %}
+          <li>{{ pt }}</li>
+          {%- endfor %}
+        </ul>
+
+        {%- if item.link %}
+        <a class="card__link" href="{{ item.link.url }}" target="_blank" rel="noopener">
+          {{ item.link.label }}
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        {%- if item.link.note %}<span class="card__note mono">{{ item.link.note }}</span>{% endif %}
+        {%- endif %}
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 03 EXPERIENCE ══════════════════════════════════════════════════ -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <header class="section__head" data-reveal>
+      <p class="eyebrow"><i>03</i> {{ d.experience.heading }}</p>
+      <span class="section__rule"></span>
+    </header>
+
+    <ol class="timeline">
+      {%- for job in d.experience.items %}
+      <li class="tl" data-reveal>
+        <span class="tl__node" aria-hidden="true"></span>
+        <p class="tl__period mono">{{ job.period }}</p>
+        <h3 class="tl__role">{{ job.role }}</h3>
+        <p class="tl__org">{{ job.org }} — {{ job.place }}</p>
+        <ul class="tl__points">
+          {%- for pt in job.points %}
+          <li>{{ pt }}</li>
+          {%- endfor %}
+        </ul>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<!-- ═══ 04 QUALIFICATIONS ══════════════════════════════════════════════ -->
+<section class="section section--alt" id="qualifications">
+  <div class="wrap">
+    <header class="section__head" data-reveal>
+      <p class="eyebrow"><i>04</i> {{ d.qualifications.heading }}</p>
+      <span class="section__rule"></span>
+    </header>
+
+    <div class="quals">
+      {%- for q in d.qualifications.items %}
+      <article class="qual" data-reveal>
+        <h3 class="qual__title">{{ q.title }}</h3>
+        <p class="qual__meta mono">{{ q.meta }}</p>
+        <p class="qual__body">{{ q.body }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 05 SKILLS ══════════════════════════════════════════════════════ -->
+<section class="section" id="skills">
+  <div class="wrap">
+    <header class="section__head" data-reveal>
+      <p class="eyebrow"><i>05</i> {{ d.skills.heading }}</p>
+      <span class="section__rule"></span>
+    </header>
+
+    <div class="skills">
+      {%- for g in d.skills.groups %}
+      <div class="skillgroup" data-reveal>
+        <h3 class="skillgroup__label mono">{{ g.label }}</h3>
+        <ul class="tags">
+          {%- for s in g.items %}
+          <li class="tag">{{ s }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endfor %}
+    </div>
+
+    <div class="interests" data-reveal>
+      <h3 class="skillgroup__label mono">{{ d.interests.heading }}</h3>
+      <p class="interests__list">
+        {%- for i in d.interests.items -%}
+        {{ i }}{% unless forloop.last %} <span class="dot">·</span> {% endunless %}
+        {%- endfor -%}
+      </p>
+    </div>
+  </div>
+</section>

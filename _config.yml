@@ -1,0 +1,49 @@
+title: James Verster
+tagline: Aspiring engineer
+description: >-
+  James Verster — sixteen-year-old aspiring engineer in Crewe, Cheshire.
+  CNC machining, technical drawing and CAD, bike workshop experience.
+  Seeking a Level 2/3 engineering apprenticeship from September 2026.
+
+url: "https://jamesverster.com"
+baseurl: ""
+
+author:
+  name: James Verster
+
+image: /assets/img/social-card.png
+
+twitter:
+  card: summary_large_image
+
+social:
+  name: James Verster
+  type: Person
+  links:
+    - https://github.com/thejamesverster
+
+github_username: thejamesverster
+lang: en-GB
+timezone: Europe/London
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+sass:
+  style: compressed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - .github
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      # jekyll-seo-tag reads `image` per page, so set it as a default for all
+      image: /assets/img/social-card.png
