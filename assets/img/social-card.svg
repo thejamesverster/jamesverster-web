@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="fine" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#5ec8ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <pattern id="coarse" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M120 0H0V120" fill="none" stroke="#5ec8ff" stroke-opacity="0.11" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glowA" cx="78%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#ffb020" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffb020" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="12%" cy="85%" r="60%">
+      <stop offset="0%" stop-color="#5ec8ff" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#5ec8ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#080b10"/>
+  <rect width="1200" height="630" fill="url(#fine)"/>
+  <rect width="1200" height="630" fill="url(#coarse)"/>
+  <rect width="1200" height="630" fill="url(#glowA)"/>
+  <rect width="1200" height="630" fill="url(#glowB)"/>
+
+  <!-- blueprint plate, right -->
+  <g transform="translate(752 168)">
+    <path d="M0 0 H250 L306 56 V246 H0 Z" fill="#5ec8ff" fill-opacity="0.05"
+          stroke="#5ec8ff" stroke-width="2.2" stroke-linejoin="round"/>
+    <g fill="none" stroke="#5ec8ff" stroke-width="1.8">
+      <circle cx="42" cy="42" r="13"/>
+      <circle cx="42" cy="204" r="13"/>
+      <circle cx="262" cy="204" r="13"/>
+      <path d="M110 108 h86 a22 22 0 0 1 0 44 h-86 a22 22 0 0 1 0-44 z"/>
+    </g>
+    <g stroke="#ffb020" stroke-width="1.6">
+      <path d="M42 30v24M30 42h24M42 192v24M30 204h24M262 192v24M250 204h24"/>
+    </g>
+    <g stroke="#7ea6d1" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="14 5 3 5">
+      <path d="M153 -22V268M-26 123H332"/>
+    </g>
+    <circle cx="306" cy="56" r="9" fill="none" stroke="#ffb020" stroke-width="2"/>
+    <circle cx="306" cy="56" r="3.2" fill="#ffb020"/>
+  </g>
+
+  <!-- text, left -->
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <g font-family="Menlo, DejaVu Sans Mono, monospace" font-size="17" letter-spacing="3.4" fill="#7b8798">
+      <text x="80" y="176">PERSONAL ENGINEERING PORTFOLIO</text>
+    </g>
+    <rect x="80" y="192" width="46" height="2" fill="#ffb020"/>
+
+    <text x="78" y="288" font-size="82" font-weight="700" fill="#ffffff" letter-spacing="-2">James Verster</text>
+    <text x="80" y="338" font-size="30" font-weight="600" fill="#ffb020" letter-spacing="0.2">Machining · Drawing · Building</text>
+
+    <text x="80" y="398" font-size="24" fill="#b6c2d2">Aspiring engineer seeking a Level 2/3</text>
+    <text x="80" y="432" font-size="24" fill="#b6c2d2">engineering apprenticeship — September 2026.</text>
+
+    <g font-family="Menlo, DejaVu Sans Mono, monospace" font-size="18" letter-spacing="3" fill="#7b8798">
+      <text x="80" y="554">JAMESVERSTER.COM</text>
+    </g>
+  </g>
+
+  <rect x="0" y="596" width="1200" height="2" fill="#ffb020" fill-opacity="0.65"/>
+  <g fill="none" stroke="#ffb020" stroke-width="2" stroke-opacity="0.8">
+    <path d="M40 40h34M40 40v34"/>
+    <path d="M1160 590h-34M1160 590v-34"/>
+  </g>
+</svg>

@@ -6,7 +6,7 @@
 profile:
   name: James Verster
   role: Aspiring engineer
-  location: Crewe, Cheshire
+  eyebrow: Aspiring engineer · Apprenticeship 2026
   status: Seeking a Level 2/3 engineering apprenticeship — September 2026
   github: https://github.com/thejamesverster
   linkedin: ""   # add a LinkedIn URL here and the button appears automatically
@@ -17,31 +17,30 @@ hero:
     - Drawing
     - Building
   lead: >-
-    Sixteen, relocating from Northern Ireland to Crewe, and starting an
-    engineering career the practical way — through the apprenticeship route.
+    Sixteen, and starting an engineering career the practical way — through
+    the apprenticeship route.
 
 about:
   heading: Profile
   body:
     - >-
-      I am a sixteen-year-old aspiring engineer, relocating from Northern
-      Ireland to Crewe to start my career through the apprenticeship route.
-      I learn by building: I am currently running my own benchtop CNC machining
-      project, documented end-to-end, and working in a bike workshop while
-      completing the Cytech Technical One qualification.
+      I am a sixteen-year-old aspiring engineer, starting my career through the
+      apprenticeship route. I learn by building: I am currently running my own
+      benchtop CNC machining project, documented end-to-end, and working in a
+      bike workshop while completing the Cytech Technical One qualification.
     - >-
       I am comfortable reading and producing technical drawings, and I am now
       transferring that skill to CAD. I am looking for a Level 2/3 engineering
       apprenticeship starting September 2026.
   facts:
-    - label: Based
-      value: Crewe, Cheshire
     - label: Available
       value: September 2026
     - label: Seeking
       value: Level 2/3 apprenticeship
     - label: Focus
       value: Machining · CAD/CAM
+    - label: Evidence
+      value: Public build log
 
 portfolio:
   heading: Personal engineering portfolio
@@ -107,7 +106,7 @@ experience:
   items:
     - role: Workshop Assistant
       org: Independent bike workshop
-      place: Crewe, Cheshire
+      place: ""      # left blank on purpose — no location published
       period: August 2026 — present
       points:
         - Assisting qualified mechanics with servicing and repair — brakes, gears, drivetrain, wheels and safety checks.
@@ -125,12 +124,11 @@ qualifications:
         requirements, torque settings, lubricants, pre-delivery inspection to
         British Standards, and consumer law — completed alongside paid workshop
         experience.
-    - title: GCSEs — CCEA (Northern Ireland)
+    - title: GCSEs
       meta: Results 20 August 2026
       body: >-
         Full GCSE results are published on 20 August 2026. Subject grades will
-        be listed here on results day, with England grade equivalents alongside
-        the CCEA letters.
+        be listed here on results day.
     - title: Engineering study
       meta: From September 2026
       body: >-
@@ -180,8 +178,8 @@ interests:
 contact:
   heading: Get in touch
   body: >-
-    I am looking for a Level 2/3 engineering apprenticeship in and around
-    Crewe, starting September 2026. The quickest way to see how I work is the
-    build log — the whole project is public, mistakes included. Employers and
-    training providers are welcome to get in touch through GitHub.
+    I am looking for a Level 2/3 engineering apprenticeship starting September
+    2026. The quickest way to see how I work is the build log — the whole
+    project is public, mistakes included. Employers and training providers are
+    welcome to get in touch through GitHub.
   references: References available on request.

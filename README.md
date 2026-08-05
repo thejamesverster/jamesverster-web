@@ -1,6 +1,9 @@
 # jamesverster.com
 
-Personal website for James Verster — aspiring engineer, Crewe, Cheshire.
+Personal website for James Verster — aspiring engineer.
+
+No location or contact details are published anywhere on the site. If you add
+any, add them in `_data/content.yml` — the templates render whatever is there.
 
 Built with [Jekyll](https://jekyllrb.com/), deployed to GitHub Pages by GitHub
 Actions on every push to `main`.

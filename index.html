@@ -1,7 +1,7 @@
 ---
 layout: default
 slug: home
-title: James Verster — Aspiring Engineer, Crewe
+title: James Verster — Aspiring Engineer
 ---
 {%- assign d = site.data.content -%}
 {%- assign p = d.profile -%}
@@ -12,7 +12,7 @@ title: James Verster — Aspiring Engineer, Crewe
 
     <div class="hero__text">
       <p class="hero__eyebrow mono">
-        <span class="tick"></span>{{ p.location }} &nbsp;·&nbsp; EST. 2009
+        <span class="tick"></span>{{ p.eyebrow }}
       </p>
 
       <h1 class="hero__title">
@@ -207,7 +207,7 @@ title: James Verster — Aspiring Engineer, Crewe
         <span class="tl__node" aria-hidden="true"></span>
         <p class="tl__period mono">{{ job.period }}</p>
         <h3 class="tl__role">{{ job.role }}</h3>
-        <p class="tl__org">{{ job.org }} — {{ job.place }}</p>
+        <p class="tl__org">{{ job.org }}{% if job.place and job.place != "" %} — {{ job.place }}{% endif %}</p>
         <ul class="tl__points">
           {%- for pt in job.points %}
           <li>{{ pt }}</li>

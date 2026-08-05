@@ -3,7 +3,7 @@ layout: default
 slug: cv
 permalink: /cv/
 title: CV — James Verster
-description: Full CV for James Verster — aspiring engineer, Crewe, Cheshire. Seeking a Level 2/3 engineering apprenticeship from September 2026.
+description: Full CV for James Verster — aspiring engineer. Seeking a Level 2/3 engineering apprenticeship from September 2026.
 ---
 {%- assign d = site.data.content -%}
 {%- assign p = d.profile -%}
@@ -15,7 +15,6 @@ description: Full CV for James Verster — aspiring engineer, Crewe, Cheshire. S
       <p class="eyebrow"><i>CV</i> Curriculum vitae</p>
       <h1 class="cv__name">{{ p.name }}</h1>
       <p class="cv__meta mono">
-        {{ p.location }} <span class="dot">·</span>
         <a href="{{ p.github }}" target="_blank" rel="noopener">github.com/{{ site.github_username }}</a>
         <span class="dot">·</span> jamesverster.com
       </p>
@@ -63,7 +62,7 @@ description: Full CV for James Verster — aspiring engineer, Crewe, Cheshire. S
         {%- for job in d.experience.items %}
         <div class="cv__entry">
           <div class="cv__entry-head">
-            <h3>{{ job.role }} <span class="cv__sub">— {{ job.org }}, {{ job.place }}</span></h3>
+            <h3>{{ job.role }} <span class="cv__sub">— {{ job.org }}{% if job.place and job.place != "" %}, {{ job.place }}{% endif %}</span></h3>
             <span class="cv__when mono">{{ job.period }}</span>
           </div>
           <ul>
